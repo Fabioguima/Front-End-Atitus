@@ -1,0 +1,92 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Pagina Principal */
+
+.pagina-principal {
+    background-color: bisque;
+    text-align: center;
+}
+
+.container-secundario {
+    font-weight: bold;
+    font-size: 20px;    
+}
+
+#child-secundario a, #child-secundario button {
+    color: black;
+    font-weight: bold;
+    font-size: 16px; 
+ 
+    padding: 8px;
+    background-color: gainsboro;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+
+/* Paginas das Receitas */
+
+.bolo-de-chocolate {
+    background-color: #DEB887;
+}
+
+.bolo-de-iogurte {
+    background-color: #32CD32;
+}
+
+.bolo-de-cenoura {
+    background-color: #FFA500;
+}
+
+.pagina-receitas, .rodapé {
+    text-align: justify;
+    font-weight: bold;
+    margin-left: 35px;
+    margin-right: 35px;
+    margin-top: 15px;
+    
+
+    /* Efeito sobre pagina */
+    padding: 30px;
+    box-shadow: 0 1px 20px rgba(0, 0, 0, .15);
+    border-radius: 15px;
+}
+
+/* Mais receitas */
+
+.mais-receitas button {
+    background-color:blue;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.mais-receitas a {
+    color: white;
+    font-size: 15px;
+}
+
+/* Rodapé */
+
+#b-rodape a, button {
+    color: black;
+    background-color: red;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+
+
+/* Imagens */
+
+.imagem-principal {
+    height: auto; 
+    width: 800px;
+    border-radius: 20px
+}
+
+.bolo {
+    height: auto; 
+    width: 500px;
+    border-radius: 20px;
+}
